@@ -20,6 +20,12 @@ repositories {
 dependencies {
   implementation 'org.springframework.boot:spring-boot-starter-webmvc'
   testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+
+      compileOnly 'org.projectlombok:lombok:1.18.22'
+	annotationProcessor 'org.projectlombok:lombok:1.18.22'
+	testCompileOnly 'org.projectlombok:lombok:1.18.22'
+	testAnnotationProcessor 'org.projectlombok:lombok:1.18.22'
+    implementation('com.github.javafaker:javafaker:1.0.2')
 }
 
 test {
